@@ -27,7 +27,7 @@ FROM --platform=$BUILDPLATFORM docker.io/golang:1.27-alpine AS supercronic
 ARG TARGETOS
 ARG TARGETARCH
 # renovate: datasource=github-releases depName=aptible/supercronic
-ARG SUPERCRONIC_VERSION=v0.2.51
+ARG SUPERCRONIC_VERSION=v0.2.52
 
 # When cross-compiling, go install puts the binary in a GOOS_GOARCH subdirectory
 RUN CGO_ENABLED=0 GOOS=${TARGETOS} GOARCH=${TARGETARCH} \
