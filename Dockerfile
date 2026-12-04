@@ -1,4 +1,4 @@
-FROM docker.io/alpine:3.24 AS base
+FROM docker.io/alpine:3.25 AS base
 
 RUN apk update  \
     && apk upgrade \
